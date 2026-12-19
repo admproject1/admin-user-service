@@ -1,0 +1,447 @@
+2026-12-19 01:21:52.025 INFO [main] [org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:55)] - Starting ApplicationTests using Java 1.8.0_461 on Edison_Zamora with PID 20920 (started by ediso in P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService)
+2026-12-19 01:21:52.034 INFO [main] [org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:635)] - No active profile set, falling back to default profiles: default
+2026-12-19 01:21:52.478 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 01:21:52.613 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 88 ms. Found 1 JPA repository interfaces.
+2026-12-19 01:21:52.619 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 01:21:52.631 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 11 ms. Found 1 JPA repository interfaces.
+2026-12-19 01:21:54.307 INFO [main] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:110)] - HikariPool-1 - Starting...
+2026-12-19 01:21:54.523 INFO [main] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:123)] - HikariPool-1 - Start completed.
+2026-12-19 01:21:54.957 INFO [main] [org.hibernate.jpa.internal.util.LogHelper.logPersistenceUnitInformation(LogHelper.java:31)] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19 01:21:54.993 INFO [main] [org.hibernate.Version.logVersion(Version.java:44)] - HHH000412: Hibernate ORM core version 5.6.3.Final
+2026-12-19 01:21:55.127 INFO [main] [org.hibernate.annotations.common.reflection.java.JavaReflectionManager.<clinit>(JavaReflectionManager.java:56)] - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-19 01:21:55.231 INFO [main] [org.hibernate.dialect.Dialect.<init>(Dialect.java:175)] - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-12-19 01:21:55.644 INFO [main] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator.initiateService(JtaPlatformInitiator.java:52)] - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-19 01:21:55.651 INFO [main] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:437)] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 01:21:56.228 WARN [main] [org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration.openEntityManagerInViewInterceptor(JpaBaseConfiguration.java:219)] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-19 01:21:56.372 INFO [main] [com.security.RexpresSecurityConfig.configure(RexpresSecurityConfig.java:103)] - >>configure security rexpresRestService<<
+2026-12-19 01:21:56.382 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/h2-console/**'] with []
+2026-12-19 01:21:56.383 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/v3/**'] with []
+2026-12-19 01:21:56.383 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/swagger-ui.html'] with []
+2026-12-19 01:21:56.384 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/swagger-ui/index.html'] with []
+2026-12-19 01:21:56.384 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/swagger-ui/index.html'] with []
+2026-12-19 01:21:56.385 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/.well-known/appspecific/com.chrome.devtools.json'] with []
+2026-12-19 01:21:56.386 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/api/auth/generarToken'] with []
+2026-12-19 01:21:56.712 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure any request with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@124e538e, org.springframework.security.web.context.SecurityContextPersistenceFilter@4ee41c66, org.springframework.security.web.header.HeaderWriterFilter@9063080, org.springframework.web.filter.CorsFilter@dcc7d1c, org.springframework.security.web.authentication.logout.LogoutFilter@5292d417, com.security.jwt.JwtTokenFilter@465e9090, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2746bc43, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@240b656f, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6ac9742e, org.springframework.security.web.session.SessionManagementFilter@63ee2891, org.springframework.security.web.access.ExceptionTranslationFilter@249fa2cb, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@1e8fd198]
+2026-12-19 01:21:57.079 INFO [main] [org.springframework.boot.StartupInfoLogger.logStarted(StartupInfoLogger.java:61)] - Started ApplicationTests in 5.475 seconds (JVM running for 7.169)
+2026-12-19 01:21:57.179 INFO [SpringApplicationShutdownHook] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.destroy(AbstractEntityManagerFactoryBean.java:651)] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 01:21:57.179 INFO [SpringApplicationShutdownHook] [org.hibernate.tool.schema.internal.SchemaDropperImpl$DelayedDropActionImpl.perform(SchemaDropperImpl.java:538)] - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-12-19 01:21:57.188 INFO [SpringApplicationShutdownHook] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:350)] - HikariPool-1 - Shutdown initiated...
+2026-12-19 01:21:57.190 INFO [SpringApplicationShutdownHook] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:352)] - HikariPool-1 - Shutdown completed.
+2026-12-19 04:17:51.784 INFO [restartedMain] [org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:55)] - Starting Application using Java 1.8.0_461 on Edison_Zamora with PID 30980 (P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService\target\classes started by ediso in P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService)
+2026-12-19 04:17:51.797 INFO [restartedMain] [org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:635)] - No active profile set, falling back to default profiles: default
+2026-12-19 04:17:51.917 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-19 04:17:51.918 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-19 04:17:52.602 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:17:52.691 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 57 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:17:52.694 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:17:52.701 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:17:54.258 INFO [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:108)] - Tomcat initialized with port(s): 8080 (http)
+2026-12-19 04:17:54.271 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-19 04:17:54.271 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting service [Tomcat]
+2026-12-19 04:17:54.272 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-19 04:17:54.386 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing Spring embedded WebApplicationContext
+2026-12-19 04:17:54.388 INFO [restartedMain] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.prepareWebApplicationContext(ServletWebServerApplicationContext.java:290)] - Root WebApplicationContext: initialization completed in 2469 ms
+2026-12-19 04:17:54.455 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:110)] - HikariPool-1 - Starting...
+2026-12-19 04:17:54.773 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:123)] - HikariPool-1 - Start completed.
+2026-12-19 04:17:54.792 INFO [restartedMain] [org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.logDataSources(H2ConsoleAutoConfiguration.java:89)] - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:8cd20d47-75c2-4bd6-b1ec-a84d9f1a21ad'
+2026-12-19 04:17:55.593 INFO [restartedMain] [org.hibernate.jpa.internal.util.LogHelper.logPersistenceUnitInformation(LogHelper.java:31)] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19 04:17:55.660 INFO [restartedMain] [org.hibernate.Version.logVersion(Version.java:44)] - HHH000412: Hibernate ORM core version 5.6.3.Final
+2026-12-19 04:17:55.889 INFO [restartedMain] [org.hibernate.annotations.common.reflection.java.JavaReflectionManager.<clinit>(JavaReflectionManager.java:56)] - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-19 04:17:56.061 INFO [restartedMain] [org.hibernate.dialect.Dialect.<init>(Dialect.java:175)] - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-12-19 04:17:56.760 INFO [restartedMain] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator.initiateService(JtaPlatformInitiator.java:52)] - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-19 04:17:56.771 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:437)] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:17:57.354 ERROR [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:61)] - Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtTokenRexpresFilter': Unsatisfied dependency expressed through field 'userDetailsServicerexpres'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userDetailServicesImpl': Unsatisfied dependency expressed through field 'loginService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'loginServiceImp': Unsatisfied dependency expressed through field 'lumapper'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.auth.mapper.LoginUsuarioMapper' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-12-19 04:17:57.387 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Stopping service [Tomcat]
+2026-12-19 04:17:57.392 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 housekeeper] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1093)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:809)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1074)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:17:57.393 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 connection adder] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.LinkedBlockingQueue.poll(LinkedBlockingQueue.java:467)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1073)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:17:57.396 WARN [restartedMain] [org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:591)] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-12-19 04:17:57.397 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.destroy(AbstractEntityManagerFactoryBean.java:651)] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:17:57.397 INFO [restartedMain] [org.hibernate.tool.schema.internal.SchemaDropperImpl$DelayedDropActionImpl.perform(SchemaDropperImpl.java:538)] - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-12-19 04:17:57.633 WARN [restartedMain] [org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:221)] - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de datos ya esta cerrada (para des-habilitar el cerrado automatico durante el shutdown de la VM, agregue ";DB_CLOSE_ON_EXIT=FALSE" a la URL de conexión)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-200]
+2026-12-19 04:17:57.634 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:350)] - HikariPool-1 - Shutdown initiated...
+2026-12-19 04:17:57.638 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:352)] - HikariPool-1 - Shutdown completed.
+2026-12-19 04:17:57.651 INFO [restartedMain] [org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener.logMessage(ConditionEvaluationReportLoggingListener.java:136)] - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-12-19 04:17:57.676 ERROR [restartedMain] [org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter.report(LoggingFailureAnalysisReporter.java:40)] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field lumapper in com.auth.service.login.LoginServiceImp required a bean of type 'com.auth.mapper.LoginUsuarioMapper' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.auth.mapper.LoginUsuarioMapper' in your configuration.
+
+2026-12-19 04:25:26.098 INFO [restartedMain] [org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:55)] - Starting Application using Java 1.8.0_461 on Edison_Zamora with PID 43776 (P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService\target\classes started by ediso in P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService)
+2026-12-19 04:25:26.108 INFO [restartedMain] [org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:635)] - No active profile set, falling back to default profiles: default
+2026-12-19 04:25:26.234 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-19 04:25:26.235 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-19 04:25:27.038 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:25:27.106 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 56 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:25:27.110 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:25:27.118 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 8 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:25:28.831 INFO [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:108)] - Tomcat initialized with port(s): 8080 (http)
+2026-12-19 04:25:28.848 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-19 04:25:28.849 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting service [Tomcat]
+2026-12-19 04:25:28.849 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-19 04:25:28.960 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing Spring embedded WebApplicationContext
+2026-12-19 04:25:28.961 INFO [restartedMain] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.prepareWebApplicationContext(ServletWebServerApplicationContext.java:290)] - Root WebApplicationContext: initialization completed in 2726 ms
+2026-12-19 04:25:29.020 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:110)] - HikariPool-1 - Starting...
+2026-12-19 04:25:29.302 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:123)] - HikariPool-1 - Start completed.
+2026-12-19 04:25:29.316 INFO [restartedMain] [org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.logDataSources(H2ConsoleAutoConfiguration.java:89)] - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:b66cd829-2be6-4a41-86d5-a7e6614994b7'
+2026-12-19 04:25:30.221 INFO [restartedMain] [org.hibernate.jpa.internal.util.LogHelper.logPersistenceUnitInformation(LogHelper.java:31)] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19 04:25:30.288 INFO [restartedMain] [org.hibernate.Version.logVersion(Version.java:44)] - HHH000412: Hibernate ORM core version 5.6.3.Final
+2026-12-19 04:25:30.483 INFO [restartedMain] [org.hibernate.annotations.common.reflection.java.JavaReflectionManager.<clinit>(JavaReflectionManager.java:56)] - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-19 04:25:30.657 INFO [restartedMain] [org.hibernate.dialect.Dialect.<init>(Dialect.java:175)] - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-12-19 04:25:31.343 INFO [restartedMain] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator.initiateService(JtaPlatformInitiator.java:52)] - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-19 04:25:31.353 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:437)] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:25:31.951 ERROR [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:61)] - Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtTokenRexpresFilter': Unsatisfied dependency expressed through field 'userDetailsServicerexpres'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userDetailServicesImpl': Unsatisfied dependency expressed through field 'loginService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'loginServiceImp': Unsatisfied dependency expressed through field 'lumapper'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.auth.mapper.LoginUsuarioMapper' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-12-19 04:25:31.983 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Stopping service [Tomcat]
+2026-12-19 04:25:31.988 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 housekeeper] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1093)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:809)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1074)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:25:31.989 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 connection adder] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.LinkedBlockingQueue.poll(LinkedBlockingQueue.java:467)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1073)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:25:31.991 WARN [restartedMain] [org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:591)] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-12-19 04:25:31.992 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.destroy(AbstractEntityManagerFactoryBean.java:651)] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:25:31.992 INFO [restartedMain] [org.hibernate.tool.schema.internal.SchemaDropperImpl$DelayedDropActionImpl.perform(SchemaDropperImpl.java:538)] - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-12-19 04:25:32.216 WARN [restartedMain] [org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:221)] - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de datos ya esta cerrada (para des-habilitar el cerrado automatico durante el shutdown de la VM, agregue ";DB_CLOSE_ON_EXIT=FALSE" a la URL de conexión)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-200]
+2026-12-19 04:25:32.217 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:350)] - HikariPool-1 - Shutdown initiated...
+2026-12-19 04:25:32.222 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:352)] - HikariPool-1 - Shutdown completed.
+2026-12-19 04:25:32.238 INFO [restartedMain] [org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener.logMessage(ConditionEvaluationReportLoggingListener.java:136)] - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-12-19 04:25:32.273 ERROR [restartedMain] [org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter.report(LoggingFailureAnalysisReporter.java:40)] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field lumapper in com.auth.service.login.LoginServiceImp required a bean of type 'com.auth.mapper.LoginUsuarioMapper' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.auth.mapper.LoginUsuarioMapper' in your configuration.
+
+2026-12-19 04:28:43.996 INFO [restartedMain] [org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:55)] - Starting Application using Java 1.8.0_461 on Edison_Zamora with PID 18644 (P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService\target\classes started by ediso in P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService)
+2026-12-19 04:28:44.006 INFO [restartedMain] [org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:635)] - No active profile set, falling back to default profiles: default
+2026-12-19 04:28:44.116 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-19 04:28:44.116 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-19 04:28:44.845 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:28:44.911 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 52 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:28:44.914 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:28:44.923 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 8 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:28:46.524 INFO [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:108)] - Tomcat initialized with port(s): 8080 (http)
+2026-12-19 04:28:46.540 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-19 04:28:46.541 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting service [Tomcat]
+2026-12-19 04:28:46.541 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-19 04:28:46.649 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing Spring embedded WebApplicationContext
+2026-12-19 04:28:46.649 INFO [restartedMain] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.prepareWebApplicationContext(ServletWebServerApplicationContext.java:290)] - Root WebApplicationContext: initialization completed in 2532 ms
+2026-12-19 04:28:46.707 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:110)] - HikariPool-1 - Starting...
+2026-12-19 04:28:46.986 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:123)] - HikariPool-1 - Start completed.
+2026-12-19 04:28:47.004 INFO [restartedMain] [org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.logDataSources(H2ConsoleAutoConfiguration.java:89)] - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:a09c5c97-e83d-4c7e-a243-d6b04f63e488'
+2026-12-19 04:28:47.776 INFO [restartedMain] [org.hibernate.jpa.internal.util.LogHelper.logPersistenceUnitInformation(LogHelper.java:31)] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19 04:28:47.840 INFO [restartedMain] [org.hibernate.Version.logVersion(Version.java:44)] - HHH000412: Hibernate ORM core version 5.6.3.Final
+2026-12-19 04:28:48.034 INFO [restartedMain] [org.hibernate.annotations.common.reflection.java.JavaReflectionManager.<clinit>(JavaReflectionManager.java:56)] - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-19 04:28:48.203 INFO [restartedMain] [org.hibernate.dialect.Dialect.<init>(Dialect.java:175)] - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-12-19 04:28:48.870 INFO [restartedMain] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator.initiateService(JtaPlatformInitiator.java:52)] - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-19 04:28:48.880 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:437)] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:28:49.465 ERROR [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:61)] - Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtTokenRexpresFilter': Unsatisfied dependency expressed through field 'userDetailsServicerexpres'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userDetailServicesImpl': Unsatisfied dependency expressed through field 'loginService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'loginServiceImp': Unsatisfied dependency expressed through field 'lumapper'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.auth.mapper.LoginUsuarioMapper' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-12-19 04:28:49.501 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Stopping service [Tomcat]
+2026-12-19 04:28:49.505 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 housekeeper] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1093)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:809)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1074)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:28:49.506 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 connection adder] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.LinkedBlockingQueue.poll(LinkedBlockingQueue.java:467)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1073)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:28:49.510 WARN [restartedMain] [org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:591)] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-12-19 04:28:49.510 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.destroy(AbstractEntityManagerFactoryBean.java:651)] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:28:49.511 INFO [restartedMain] [org.hibernate.tool.schema.internal.SchemaDropperImpl$DelayedDropActionImpl.perform(SchemaDropperImpl.java:538)] - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-12-19 04:28:49.738 WARN [restartedMain] [org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:221)] - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de datos ya esta cerrada (para des-habilitar el cerrado automatico durante el shutdown de la VM, agregue ";DB_CLOSE_ON_EXIT=FALSE" a la URL de conexión)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-200]
+2026-12-19 04:28:49.739 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:350)] - HikariPool-1 - Shutdown initiated...
+2026-12-19 04:28:49.743 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:352)] - HikariPool-1 - Shutdown completed.
+2026-12-19 04:28:49.758 INFO [restartedMain] [org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener.logMessage(ConditionEvaluationReportLoggingListener.java:136)] - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-12-19 04:28:49.782 ERROR [restartedMain] [org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter.report(LoggingFailureAnalysisReporter.java:40)] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field lumapper in com.auth.service.login.LoginServiceImp required a bean of type 'com.auth.mapper.LoginUsuarioMapper' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.auth.mapper.LoginUsuarioMapper' in your configuration.
+
+2026-12-19 04:31:22.873 INFO [restartedMain] [org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:55)] - Starting Application using Java 1.8.0_461 on Edison_Zamora with PID 44052 (P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService\target\classes started by ediso in P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService)
+2026-12-19 04:31:22.885 INFO [restartedMain] [org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:635)] - No active profile set, falling back to default profiles: default
+2026-12-19 04:31:23.009 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-19 04:31:23.010 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-19 04:31:23.705 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:31:23.771 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 53 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:31:23.774 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:31:23.782 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 8 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:31:25.317 INFO [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:108)] - Tomcat initialized with port(s): 8080 (http)
+2026-12-19 04:31:25.329 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-19 04:31:25.330 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting service [Tomcat]
+2026-12-19 04:31:25.330 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-19 04:31:25.424 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing Spring embedded WebApplicationContext
+2026-12-19 04:31:25.424 INFO [restartedMain] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.prepareWebApplicationContext(ServletWebServerApplicationContext.java:290)] - Root WebApplicationContext: initialization completed in 2413 ms
+2026-12-19 04:31:25.463 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:110)] - HikariPool-1 - Starting...
+2026-12-19 04:31:25.739 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:123)] - HikariPool-1 - Start completed.
+2026-12-19 04:31:25.753 INFO [restartedMain] [org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.logDataSources(H2ConsoleAutoConfiguration.java:89)] - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:9c19620d-b452-48ff-9765-ff1bd6cae69b'
+2026-12-19 04:31:26.512 INFO [restartedMain] [org.hibernate.jpa.internal.util.LogHelper.logPersistenceUnitInformation(LogHelper.java:31)] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19 04:31:26.581 INFO [restartedMain] [org.hibernate.Version.logVersion(Version.java:44)] - HHH000412: Hibernate ORM core version 5.6.3.Final
+2026-12-19 04:31:26.781 INFO [restartedMain] [org.hibernate.annotations.common.reflection.java.JavaReflectionManager.<clinit>(JavaReflectionManager.java:56)] - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-19 04:31:26.936 INFO [restartedMain] [org.hibernate.dialect.Dialect.<init>(Dialect.java:175)] - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-12-19 04:31:27.590 INFO [restartedMain] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator.initiateService(JtaPlatformInitiator.java:52)] - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-19 04:31:27.602 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:437)] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:31:28.197 ERROR [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:61)] - Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtTokenRexpresFilter': Unsatisfied dependency expressed through field 'userDetailsServicerexpres'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userDetailServicesImpl': Unsatisfied dependency expressed through field 'loginService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'loginServiceImp': Unsatisfied dependency expressed through field 'lumapper'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.auth.mapper.LoginUsuarioMapper' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-12-19 04:31:28.232 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Stopping service [Tomcat]
+2026-12-19 04:31:28.237 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 housekeeper] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1093)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:809)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1074)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:31:28.238 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 connection adder] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.LinkedBlockingQueue.poll(LinkedBlockingQueue.java:467)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1073)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:31:28.241 WARN [restartedMain] [org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:591)] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-12-19 04:31:28.241 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.destroy(AbstractEntityManagerFactoryBean.java:651)] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:31:28.242 INFO [restartedMain] [org.hibernate.tool.schema.internal.SchemaDropperImpl$DelayedDropActionImpl.perform(SchemaDropperImpl.java:538)] - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-12-19 04:31:28.472 WARN [restartedMain] [org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:221)] - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de datos ya esta cerrada (para des-habilitar el cerrado automatico durante el shutdown de la VM, agregue ";DB_CLOSE_ON_EXIT=FALSE" a la URL de conexión)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-200]
+2026-12-19 04:31:28.473 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:350)] - HikariPool-1 - Shutdown initiated...
+2026-12-19 04:31:28.479 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:352)] - HikariPool-1 - Shutdown completed.
+2026-12-19 04:31:28.497 INFO [restartedMain] [org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener.logMessage(ConditionEvaluationReportLoggingListener.java:136)] - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-12-19 04:31:28.534 ERROR [restartedMain] [org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter.report(LoggingFailureAnalysisReporter.java:40)] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field lumapper in com.auth.service.login.LoginServiceImp required a bean of type 'com.auth.mapper.LoginUsuarioMapper' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.auth.mapper.LoginUsuarioMapper' in your configuration.
+
+2026-12-19 04:33:44.829 INFO [restartedMain] [org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:55)] - Starting Application using Java 1.8.0_461 on Edison_Zamora with PID 48912 (P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService\target\classes started by ediso in P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService)
+2026-12-19 04:33:44.838 INFO [restartedMain] [org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:635)] - No active profile set, falling back to default profiles: default
+2026-12-19 04:33:44.982 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-19 04:33:44.983 INFO [restartedMain] [org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:255)] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-19 04:33:45.675 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:33:45.736 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 51 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:33:45.739 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 04:33:45.747 INFO [restartedMain] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 7 ms. Found 1 JPA repository interfaces.
+2026-12-19 04:33:47.240 INFO [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:108)] - Tomcat initialized with port(s): 8080 (http)
+2026-12-19 04:33:47.252 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-19 04:33:47.252 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting service [Tomcat]
+2026-12-19 04:33:47.252 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-19 04:33:47.339 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Initializing Spring embedded WebApplicationContext
+2026-12-19 04:33:47.340 INFO [restartedMain] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.prepareWebApplicationContext(ServletWebServerApplicationContext.java:290)] - Root WebApplicationContext: initialization completed in 2356 ms
+2026-12-19 04:33:47.385 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:110)] - HikariPool-1 - Starting...
+2026-12-19 04:33:47.676 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:123)] - HikariPool-1 - Start completed.
+2026-12-19 04:33:47.691 INFO [restartedMain] [org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.logDataSources(H2ConsoleAutoConfiguration.java:89)] - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:beade3ad-5007-4d1d-aacf-ce730d89859f'
+2026-12-19 04:33:48.607 INFO [restartedMain] [org.hibernate.jpa.internal.util.LogHelper.logPersistenceUnitInformation(LogHelper.java:31)] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19 04:33:48.695 INFO [restartedMain] [org.hibernate.Version.logVersion(Version.java:44)] - HHH000412: Hibernate ORM core version 5.6.3.Final
+2026-12-19 04:33:48.934 INFO [restartedMain] [org.hibernate.annotations.common.reflection.java.JavaReflectionManager.<clinit>(JavaReflectionManager.java:56)] - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-19 04:33:49.145 INFO [restartedMain] [org.hibernate.dialect.Dialect.<init>(Dialect.java:175)] - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-12-19 04:33:50.016 INFO [restartedMain] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator.initiateService(JtaPlatformInitiator.java:52)] - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-19 04:33:50.027 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:437)] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:33:50.621 ERROR [restartedMain] [org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:61)] - Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtTokenRexpresFilter': Unsatisfied dependency expressed through field 'userDetailsServicerexpres'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userDetailServicesImpl': Unsatisfied dependency expressed through field 'loginService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'loginServiceImp': Unsatisfied dependency expressed through field 'lumapper'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.auth.mapper.LoginUsuarioMapper' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-12-19 04:33:50.660 INFO [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - Stopping service [Tomcat]
+2026-12-19 04:33:50.665 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 housekeeper] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1093)
+ java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:809)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1074)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:33:50.666 WARN [restartedMain] [org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)] - The web application [ROOT] appears to have started a thread named [HikariPool-1 connection adder] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ sun.misc.Unsafe.park(Native Method)
+ java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:215)
+ java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2078)
+ java.util.concurrent.LinkedBlockingQueue.poll(LinkedBlockingQueue.java:467)
+ java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1073)
+ java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1134)
+ java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+ java.lang.Thread.run(Thread.java:750)
+2026-12-19 04:33:50.668 WARN [restartedMain] [org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:591)] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-12-19 04:33:50.669 INFO [restartedMain] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.destroy(AbstractEntityManagerFactoryBean.java:651)] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 04:33:50.670 INFO [restartedMain] [org.hibernate.tool.schema.internal.SchemaDropperImpl$DelayedDropActionImpl.perform(SchemaDropperImpl.java:538)] - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-12-19 04:33:50.906 WARN [restartedMain] [org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:221)] - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de datos ya esta cerrada (para des-habilitar el cerrado automatico durante el shutdown de la VM, agregue ";DB_CLOSE_ON_EXIT=FALSE" a la URL de conexión)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-200]
+2026-12-19 04:33:50.907 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:350)] - HikariPool-1 - Shutdown initiated...
+2026-12-19 04:33:50.916 INFO [restartedMain] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:352)] - HikariPool-1 - Shutdown completed.
+2026-12-19 04:33:50.936 INFO [restartedMain] [org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener.logMessage(ConditionEvaluationReportLoggingListener.java:136)] - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-12-19 04:33:50.980 ERROR [restartedMain] [org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter.report(LoggingFailureAnalysisReporter.java:40)] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field lumapper in com.auth.service.login.LoginServiceImp required a bean of type 'com.auth.mapper.LoginUsuarioMapper' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.auth.mapper.LoginUsuarioMapper' in your configuration.
+
+2026-12-19 17:37:51.152 INFO [main] [org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:55)] - Starting ApplicationTests using Java 1.8.0_461 on Edison_Zamora with PID 31372 (started by ediso in P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService)
+2026-12-19 17:37:51.162 INFO [main] [org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:635)] - No active profile set, falling back to default profiles: default
+2026-12-19 17:37:51.770 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 17:37:51.815 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 39 ms. Found 1 JPA repository interfaces.
+2026-12-19 17:37:51.817 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 17:37:51.822 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interfaces.
+2026-12-19 17:37:52.791 INFO [main] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:110)] - HikariPool-1 - Starting...
+2026-12-19 17:37:52.954 INFO [main] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:123)] - HikariPool-1 - Start completed.
+2026-12-19 17:37:53.342 INFO [main] [org.hibernate.jpa.internal.util.LogHelper.logPersistenceUnitInformation(LogHelper.java:31)] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19 17:37:53.397 INFO [main] [org.hibernate.Version.logVersion(Version.java:44)] - HHH000412: Hibernate ORM core version 5.6.3.Final
+2026-12-19 17:37:53.530 INFO [main] [org.hibernate.annotations.common.reflection.java.JavaReflectionManager.<clinit>(JavaReflectionManager.java:56)] - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-19 17:37:53.633 INFO [main] [org.hibernate.dialect.Dialect.<init>(Dialect.java:175)] - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-12-19 17:37:54.071 INFO [main] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator.initiateService(JtaPlatformInitiator.java:52)] - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-19 17:37:54.077 INFO [main] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:437)] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 17:37:54.728 WARN [main] [org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration.openEntityManagerInViewInterceptor(JpaBaseConfiguration.java:219)] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-19 17:37:55.008 INFO [main] [com.security.RexpresSecurityConfig.configure(RexpresSecurityConfig.java:103)] - >>configure security rexpresRestService<<
+2026-12-19 17:37:55.014 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/h2-console/**'] with []
+2026-12-19 17:37:55.015 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/v3/**'] with []
+2026-12-19 17:37:55.015 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/swagger-ui.html'] with []
+2026-12-19 17:37:55.016 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/swagger-ui/index.html'] with []
+2026-12-19 17:37:55.016 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/swagger-ui/index.html'] with []
+2026-12-19 17:37:55.017 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/.well-known/appspecific/com.chrome.devtools.json'] with []
+2026-12-19 17:37:55.018 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/api/auth/generarToken'] with []
+2026-12-19 17:37:55.406 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure any request with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4474c514, org.springframework.security.web.context.SecurityContextPersistenceFilter@6903ef57, org.springframework.security.web.header.HeaderWriterFilter@6237927a, org.springframework.web.filter.CorsFilter@465eb466, org.springframework.security.web.authentication.logout.LogoutFilter@66464f27, com.security.jwt.JwtTokenFilter@4b024fb2, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5d18a787, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@446dc997, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5fc44b4b, org.springframework.security.web.session.SessionManagementFilter@105e8710, org.springframework.security.web.access.ExceptionTranslationFilter@37f687c1, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@29509774]
+2026-12-19 17:37:55.802 INFO [main] [org.springframework.boot.StartupInfoLogger.logStarted(StartupInfoLogger.java:61)] - Started ApplicationTests in 5.105 seconds (JVM running for 7.043)
+2026-12-19 17:37:55.892 INFO [SpringApplicationShutdownHook] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.destroy(AbstractEntityManagerFactoryBean.java:651)] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 17:37:55.892 INFO [SpringApplicationShutdownHook] [org.hibernate.tool.schema.internal.SchemaDropperImpl$DelayedDropActionImpl.perform(SchemaDropperImpl.java:538)] - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-12-19 17:37:55.898 INFO [SpringApplicationShutdownHook] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:350)] - HikariPool-1 - Shutdown initiated...
+2026-12-19 17:37:55.901 INFO [SpringApplicationShutdownHook] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:352)] - HikariPool-1 - Shutdown completed.
+2026-12-19 17:45:03.597 INFO [main] [org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:55)] - Starting ApplicationTests using Java 1.8.0_461 on Edison_Zamora with PID 38280 (started by ediso in P:\EZDAPP\WORK_SPACE_OLD\admin-user-service\rexpresRestService)
+2026-12-19 17:45:03.606 INFO [main] [org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:635)] - No active profile set, falling back to default profiles: default
+2026-12-19 17:45:04.035 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 17:45:04.079 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 38 ms. Found 1 JPA repository interfaces.
+2026-12-19 17:45:04.081 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:132)] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19 17:45:04.087 INFO [main] [org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:201)] - Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interfaces.
+2026-12-19 17:45:05.048 INFO [main] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:110)] - HikariPool-1 - Starting...
+2026-12-19 17:45:05.209 INFO [main] [com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:123)] - HikariPool-1 - Start completed.
+2026-12-19 17:45:05.592 INFO [main] [org.hibernate.jpa.internal.util.LogHelper.logPersistenceUnitInformation(LogHelper.java:31)] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-19 17:45:05.632 INFO [main] [org.hibernate.Version.logVersion(Version.java:44)] - HHH000412: Hibernate ORM core version 5.6.3.Final
+2026-12-19 17:45:05.783 INFO [main] [org.hibernate.annotations.common.reflection.java.JavaReflectionManager.<clinit>(JavaReflectionManager.java:56)] - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-19 17:45:05.901 INFO [main] [org.hibernate.dialect.Dialect.<init>(Dialect.java:175)] - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-12-19 17:45:06.374 INFO [main] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator.initiateService(JtaPlatformInitiator.java:52)] - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-19 17:45:06.380 INFO [main] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:437)] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 17:45:06.977 WARN [main] [org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration.openEntityManagerInViewInterceptor(JpaBaseConfiguration.java:219)] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-19 17:45:07.236 INFO [main] [com.security.RexpresSecurityConfig.configure(RexpresSecurityConfig.java:103)] - >>configure security rexpresRestService<<
+2026-12-19 17:45:07.241 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/h2-console/**'] with []
+2026-12-19 17:45:07.241 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/v3/**'] with []
+2026-12-19 17:45:07.242 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/swagger-ui.html'] with []
+2026-12-19 17:45:07.242 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/swagger-ui/index.html'] with []
+2026-12-19 17:45:07.242 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/swagger-ui/index.html'] with []
+2026-12-19 17:45:07.246 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/.well-known/appspecific/com.chrome.devtools.json'] with []
+2026-12-19 17:45:07.247 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure Ant [pattern='/api/auth/generarToken'] with []
+2026-12-19 17:45:07.694 INFO [main] [org.springframework.security.web.DefaultSecurityFilterChain.<init>(DefaultSecurityFilterChain.java:51)] - Will secure any request with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5ce593bc, org.springframework.security.web.context.SecurityContextPersistenceFilter@3a9a12a1, org.springframework.security.web.header.HeaderWriterFilter@399ac1a3, org.springframework.web.filter.CorsFilter@5b6789cf, org.springframework.security.web.authentication.logout.LogoutFilter@58052571, com.security.jwt.JwtTokenFilter@772db1d8, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@22a89db, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1912ba29, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@70882cb7, org.springframework.security.web.session.SessionManagementFilter@4a29520e, org.springframework.security.web.access.ExceptionTranslationFilter@7442be61, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@70ca533a]
+2026-12-19 17:45:08.303 INFO [main] [org.springframework.boot.StartupInfoLogger.logStarted(StartupInfoLogger.java:61)] - Started ApplicationTests in 5.001 seconds (JVM running for 6.045)
+2026-12-19 17:45:08.419 INFO [SpringApplicationShutdownHook] [org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.destroy(AbstractEntityManagerFactoryBean.java:651)] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19 17:45:08.420 INFO [SpringApplicationShutdownHook] [org.hibernate.tool.schema.internal.SchemaDropperImpl$DelayedDropActionImpl.perform(SchemaDropperImpl.java:538)] - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-12-19 17:45:08.428 INFO [SpringApplicationShutdownHook] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:350)] - HikariPool-1 - Shutdown initiated...
+2026-12-19 17:45:08.430 INFO [SpringApplicationShutdownHook] [com.zaxxer.hikari.HikariDataSource.close(HikariDataSource.java:352)] - HikariPool-1 - Shutdown completed.

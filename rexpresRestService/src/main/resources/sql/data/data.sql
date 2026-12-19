@@ -1,0 +1,1 @@
+INSERT INTO LOGINUSUARIO (ID,CORREO, PASSWORD, NOMBRE, ROLE) VALUES ('c257de9d-86be-4ec4-9e1b-1b095460059c','edisonzamoradaudo2@gmail.com','$2a$10$XsxL7X62GvmQ8biGie/XcuOVQ92wN1UIow2go.hRfLOPOUHcD46JK','edisonzamora','ADM');
