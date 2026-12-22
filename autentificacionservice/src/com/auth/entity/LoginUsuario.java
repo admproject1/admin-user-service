@@ -15,7 +15,6 @@ import lombok.Data;
 public class LoginUsuario {
 	
 	@Id
-//	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Column(name = "id")
 	private UUID  id;
 	
@@ -26,6 +25,7 @@ public class LoginUsuario {
 	private String nombre;
 	
 	private String role;
+	
 	@PrePersist
     public void generarId() {
         if (this.id == null) {

@@ -6,7 +6,7 @@ import org.springframework.boot.web.servlet.support.SpringBootServletInitializer
 import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 
 @SpringBootApplication(scanBasePackages = {"com.services.rexpres",
-"com.auth.*"})
+"com.auth.*","com.exception"})
 //@EntityScan(basePackages={"com.persistence.entity"})
 @EnableJpaRepositories(basePackages = {"com.services.rexpres.repository"})
 //@Configuration

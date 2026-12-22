@@ -7,7 +7,7 @@
 		<groupId>com.rexpres.rest</groupId>
 		<artifactId>restpomparent</artifactId>
 		<version>1.0.0</version>
-		<relativePath>../restpomparent/pom</relativePath>
+		<relativePath>../restpomparent/pom.xml</relativePath>
 	</parent>
 
 	<artifactId>rexpresservice</artifactId>

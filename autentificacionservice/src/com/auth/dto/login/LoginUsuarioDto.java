@@ -1,7 +1,9 @@
-package com.auth.dto;
+package com.auth.dto.login;
 
 import org.springframework.lang.NonNull;
 import org.springframework.lang.Nullable;
+
+import com.auth.dto.BaseDto;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
