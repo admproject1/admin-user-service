@@ -1,11 +1,12 @@
 package com.auth.service.auth;
-
-import com.auth.dto.LoginUsuarioDto;
-import com.auth.request.AuthRequest;
+import com.auth.entity.Autentificacion;
+import com.auth.request.auth.AuthRequest;
+import com.auth.response.auth.AuthResponse;
 
 public interface AuthService {
-	
-	public AuthRequest authAltaUsuario(LoginUsuarioDto dto);
-	
-	public AuthRequest authGenerarToken(AuthRequest dto);
+		
+	public AuthResponse authGenerarToken(AuthRequest request);
+	public AuthResponse buscaCorreo(String correo);
+	public AuthResponse buscaNombre(String nombre_usiario);
+	public AuthResponse guardar(Autentificacion aue);
 }

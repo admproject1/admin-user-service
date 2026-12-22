@@ -1,0 +1,9 @@
+image: maven:3.9.9-eclipse-temurin-8
+
+stages:
+  - compile
+
+compile:
+  stage: compile
+  script:
+    - mvn -B -f restpomparent/pom.xml compile

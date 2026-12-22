@@ -2,7 +2,7 @@ package com.auth.mapper;
 
 import org.mapstruct.Mapper;
 
-import com.auth.dto.LoginUsuarioDto;
+import com.auth.dto.login.LoginUsuarioDto;
 import com.auth.entity.LoginUsuario;
 
 @Mapper()

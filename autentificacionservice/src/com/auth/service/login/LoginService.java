@@ -1,12 +1,12 @@
 package com.auth.service.login;
 
-import com.auth.dto.LoginUsuarioDto;
+import com.auth.dto.login.LoginUsuarioDto;
 
 public interface LoginService {
 
-	public LoginUsuarioDto guardarUsuarioLogin(LoginUsuarioDto dto);
+	public LoginUsuarioDto buscarCorreo(LoginUsuarioDto dto);
 	
-	public LoginUsuarioDto buscarLoginPorCorreo(LoginUsuarioDto dto);
+	public LoginUsuarioDto buscarNombre(LoginUsuarioDto dto);
 	
 	
 }
